@@ -7,7 +7,6 @@
   z-index: 1000;
 }
 
-
 .navbar-custom .navbar-brand {
   color: white;
   font-size: 25px;
@@ -72,8 +71,8 @@
   text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.7);
 }
 .rocket {
-    width: 100px;
-    height: auto;
+  width: 100px;
+  height: auto;
 }
 
 .card {
@@ -121,3 +120,38 @@
   line-height: 1.8;
 }
 
+.container {
+  margin-top: 10%;
+  display: flex;
+  gap: 10%;
+  margin-right: 18%;
+}
+.container-img > img {
+  height: 600px;
+  width: 700px;
+  border-radius: 150px 0 150px 0;
+}
+.container-info {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+.container-info > h3 {
+  font-size: 120px;
+  font-weight: 800;
+}
+.container-info > p {
+  font-size: 20px;
+  font-weight: 500;
+  width: 676px;
+  padding-top: 16px;
+}
+
+.container-info > h4 {
+  font-size: 36px;
+  font-weight: 700;
+}
+.container-info >h4 > span {
+  font-size: 18px;
+  opacity: 0.5;
+}
