@@ -155,3 +155,21 @@
   font-size: 18px;
   opacity: 0.5;
 }
+.numbers > img {
+    margin-top: 10%;
+    width: 100%;
+    height: 542px;
+    object-fit: cover;
+    filter: blur(2px);
+}
+.numbers {
+  position: relative;
+}
+
+.numbers > div {
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
