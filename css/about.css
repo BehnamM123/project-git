@@ -173,3 +173,62 @@
   transform: translate(-50%, -50%);
 }
 
+.gallery {
+  width: 100%;
+  padding: 50px 4%;
+  margin-top: 15%;
+}
+
+.gallery h5 {
+  font-size: 28px;
+}
+
+.gallery h2 {
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.gallery-grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 260px);
+  gap: 15px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.gallery-item h4 {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  text-shadow: 0 2px 5px black;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.bali {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.dubai {
+  grid-column: span 2;
+}
+
