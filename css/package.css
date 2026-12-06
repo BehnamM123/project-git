@@ -144,3 +144,31 @@
   object-fit: cover;
   object-position: center;
 }
+
+
+
+.cardet {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+  height: 900px;
+}
+.cardet img{
+    width: 100%;
+    height: 500px;
+}
+.text-carde {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 440px;
+  box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+}
+.cards-text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
