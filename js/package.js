@@ -15,3 +15,14 @@ darkBtn.addEventListener('click' , ()=>{
         x.classList.toggle('shadowlight')
     })
 })
+const scrollBtn = document.querySelector('.scroll-btn')
+ window.addEventListener('scroll' , ()=>{
+    if(window.scrollY>window.innerHeight){
+        scrollBtn.classList.add('scroll-btn-show')
+    }
+ })
+scrollBtn.addEventListener('click' , ()=>{
+    window.scrollTo({
+        top:0
+    })
+})
