@@ -15,3 +15,78 @@
     box-sizing: border-box;
     font-family: IranSans;
 }
+
+
+
+.navbar-custom {
+  background: rgba(0, 0, 0, 0.35) !important;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar-custom .navbar-brand {
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.navbar-custom .nav-link {
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #c9e6ff;
+}
+
+.navbar-custom .dropdown-menu {
+  border: none;
+  border-radius: 5px;
+}
+
+.search-btn {
+  color: white;
+  font-size: 18px;
+}
+
+.search-btn:hover {
+  color: #c9e6ff;
+}
+
+.navbar-custom .navbar-toggler {
+  border-color: white;
+}
+
+.navbar-custom .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+.navbar-brand img {
+  width: 350px;
+  height: auto;
+  object-fit: contain;
+}
+.navbar-nav {
+  gap: 100px;
+  font-weight: 600;
+}
+.banner-img {
+  height: 879px;
+}
+.banner-text {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+
+.banner-text h1 {
+  font-size: 60px;
+  font-weight: bold;
+  text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.7);
+}
