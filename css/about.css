@@ -1,3 +1,20 @@
+@font-face {
+  font-family: IranSans;
+  src:
+    url(../assets/font/IRANSansWeb.eot) format(eot),
+    url(../assets/font/IRANSansWeb.ttf) format(ttf),
+    url(../assets/font/IRANSansWeb.woff) format(woff),
+    url(../assets/font/IRANSansWeb.woff2) format(woff2);
+}
+
+*{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: IranSans;
+}
 .navbar-custom {
   background: rgba(0, 0, 0, 0.35) !important;
   position: absolute;
